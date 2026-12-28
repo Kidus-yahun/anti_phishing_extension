@@ -116,8 +116,7 @@ PhishShield-AI/
    - Edge: `edge://extensions`
 3. Toggle on **"Developer mode"** in the top-right corner.
 4. Click the **"Load unpacked"** button.
-5. Select the **`extension`** folder inside this project:
-   `C:\Users\Easy Tech\Documents\pro\PhishShield-AI\extension`
+5. Select the **`extension`** folder inside this project (the `extension/` folder in your cloned repo).
 6. Pin **PhishShield AI** to your toolbar!
 
 ### 🧪 Testing the Extension Immediately
@@ -131,7 +130,7 @@ PhishShield-AI/
 
 ### 1. Setup Virtual Environment
 ```bash
-cd C:\Users\Easy Tech\Documents\pro\PhishShield-AI
+cd anti_phishing_extension
 
 python -m venv venv
 # On Windows:
